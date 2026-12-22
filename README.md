@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/36730290/README.1.md)
 # Лабораторна робота №4 (Варіант 9)
 
 **Студент:** Кріль М. Б. **Група:** ІСТ-21/1
